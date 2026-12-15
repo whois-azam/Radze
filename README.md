@@ -1,17 +1,16 @@
 # Radze Project
 
-An early-stage exploration into network-traffic privacy using controlled cover traffic so that to see and control access over your traffic
+An early-stage project exploring network traffic privacy using controlled cover traffic, with the idea of being able to see and have more control over what's going out through your network
+The idea is to build a local tool that works alongside regular network activity on a user-selected interface and adds configurable synthetic traffic. Packet sizes, timing and overall traffic volume will be adjustable within random limits. Mainly want to explore whether adding this kind of traffic can make traffic analysis and correlation attacks harder and where its actual limits are
 
-So the idea is to build a local tool that sits alongside regular network activity on a user-selected interface and sends configurable synthetic traffic. Timing, packet sizes and overall volume would be adjustable within randomized bounds. The main question I want to explore is whether controlled cover traffic like this meaningfully complicates traffic-analysis and correlation attacks or where its practical limits are.
-
-Any future experiments will be strictly user-controlled and confined to networks and machines I own or have permission to test on ©️*
+(Any experiments will be user-controlled and limited to networks and machines I own or have permission to test on)*
 
 ## Planned direction
 
-I plan to build the core engine, timing/volume logic, and system-level pieces in Rust, with C++ for supporting low-level networking components where it makes sense. Right now, those are just the target languages rather than working code will be thinking if i can get over with other languages along.
+Planning to build the core engine, timing and traffic logic mainly in Rust, with C++ for low-level networking parts wherever it makes sense. These are the planned languages for now, might explore other options along the way as development moves forward
 
 ## Status
 
-Initial setup. Implementation has not started yet, and nothing here handles (packet generation, interface integration, or traffic obfuscation yet).
-will be trying to get over it as soon as possible stay tuned.
-In progress.
+Initial setup, implementation has not started yet. Nothing here handles packet generation, network interface integration or traffic obfuscation at the moment
+
+Will be trying to get things moving as soon as possible, stay tuned
