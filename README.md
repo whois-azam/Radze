@@ -13,3 +13,5 @@ I plan to build the core engine, timing/volume logic, and system-level pieces in
 ## Status
 
 Initial setup. Implementation has not started yet, and nothing here handles packet generation, interface integration, or traffic obfuscation yet.
+
+In progress.
